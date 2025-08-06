@@ -1,0 +1,32 @@
+{
+  "manifest_version": 3,
+  "name": "Canvas DVUSD Module Tracker",
+  "version": "1.0",
+  "description": "Displays incomplete modules from dvusd.instructure.com in a bottom-right popup.",
+  "permissions": [
+    "storage",
+    "scripting",
+    "activeTab"
+  ],
+  "host_permissions": [
+    "https://dvusd.instructure.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Show Canvas Modules"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://dvusd.instructure.com/*"],
+      "js": ["content.js"]
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["popup.html", "popup.js", "popup.css"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}

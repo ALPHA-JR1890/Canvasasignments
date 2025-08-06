@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Canvas DVUSD Module Tracker</title>
+  <meta name="viewport" content="width=400,initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="canvas-module-popup">
+    <div id="popup-content">
+      <h3>Incomplete Modules</h3>
+      <div id="setup" style="display:none;">
+        <label>Canvas Domain:<br>
+          <input id="domain" placeholder="dvusd.instructure.com" value="dvusd.instructure.com" />
+        </label><br>
+        <label>API Token:<br>
+          <input id="token" placeholder="Paste your token here" type="password" />
+        </label><br>
+        <button id="save-setup">Save & Load</button>
+        <p style="font-size:12px;margin-top:8px;">
+          <a href="https://community.canvaslms.com/t5/Instructor-Guide/How-do-I-generate-a-Canvas-API-access-token-as-an-instructor/ta-p/350" target="_blank">How to get a Canvas API token?</a>
+        </p>
+      </div>
+      <div id="modules">Loading...</div>
+      <button id="setup-btn" style="margin-top:10px;font-size:11px;">Setup/Change Credentials</button>
+    </div>
+  </div>
+  <script src="main.js"></script>
+</body>
+</html>
